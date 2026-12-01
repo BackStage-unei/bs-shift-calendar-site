@@ -1,12 +1,6 @@
 {
  "casts": [
   {
-   "name": "7_ko",
-   "rank": "bronze",
-   "icon": "assets/icons/c046.webp",
-   "app_id": 446
-  },
-  {
    "name": "EdeN",
    "rank": "",
    "icon": "assets/icons/c154.webp",
@@ -713,12 +707,6 @@
    "rank": "",
    "icon": "assets/icons/c074.webp",
    "app_id": 517
-  },
-  {
-   "name": "蔦ヰ田リウ",
-   "rank": "bronze",
-   "icon": "assets/icons/c034.webp",
-   "app_id": 407
   },
   {
    "name": "西那てまり",
