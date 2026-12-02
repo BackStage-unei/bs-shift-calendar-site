@@ -74,7 +74,7 @@
   },
   {
    "name": "にこ",
-   "rank": "",
+   "rank": "bronze",
    "icon": "assets/icons/c037.webp",
    "app_id": 416
   },
@@ -338,7 +338,7 @@
   },
   {
    "name": "寝猫なな",
-   "rank": "",
+   "rank": "bronze",
    "icon": "assets/icons/c072.webp",
    "app_id": 514
   },
@@ -362,13 +362,13 @@
   },
   {
    "name": "山田　何某",
-   "rank": "",
+   "rank": "bronze",
    "icon": "assets/icons/c185.webp",
    "app_id": 782
   },
   {
    "name": "微々",
-   "rank": "silver",
+   "rank": "bronze",
    "icon": "assets/icons/c112.webp",
    "app_id": 616
   },
@@ -644,7 +644,7 @@
   },
   {
    "name": "笑空虹心",
-   "rank": "bronze",
+   "rank": "",
    "icon": "assets/icons/c142.webp",
    "app_id": 554
   },
@@ -740,7 +740,7 @@
   },
   {
    "name": "郵便めぇる",
-   "rank": "",
+   "rank": "bronze",
    "icon": "assets/icons/c151.webp",
    "app_id": 682
   },
