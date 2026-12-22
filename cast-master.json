@@ -199,12 +199,6 @@
    "app_id": 637
   },
   {
-   "name": "九木ヨタカ💡",
-   "rank": "",
-   "icon": "assets/icons/c125.webp",
-   "app_id": 633
-  },
-  {
    "name": "二階堂レイ",
    "rank": "",
    "icon": "assets/icons/c173.webp",
@@ -431,6 +425,12 @@
    "rank": "",
    "icon": "assets/icons/c182.webp",
    "app_id": 773
+  },
+  {
+   "name": "月白 うさ🐰❤️",
+   "rank": "",
+   "icon": "assets/icons/c188.webp",
+   "app_id": 769
   },
   {
    "name": "月白めろあ",
