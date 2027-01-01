@@ -259,12 +259,6 @@
    "app_id": 628
   },
   {
-   "name": "境内リカ",
-   "rank": "bronze",
-   "icon": "assets/icons/c036.webp",
-   "app_id": 414
-  },
-  {
    "name": "夜叉刀神 りょう",
    "rank": "",
    "icon": "assets/icons/c163.webp",
@@ -329,12 +323,6 @@
    "rank": "bronze",
    "icon": "assets/icons/c072.webp",
    "app_id": 514
-  },
-  {
-   "name": "小向なのか",
-   "rank": "bronze",
-   "icon": "assets/icons/c029.webp",
-   "app_id": 391
   },
   {
    "name": "小鞠るな",
